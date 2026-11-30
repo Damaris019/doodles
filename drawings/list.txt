@@ -16,3 +16,4 @@ mushroom.txt
 star.txt
 pizza.txt
 butterfly.txt
+donut.txt
