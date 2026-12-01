@@ -11,7 +11,7 @@
 -->
 
 title: Birthday Party Doodles
-by: Miguel Manfre, Damaris, Miguel Torres
+by: Miguel Manfre, Damaris, Miguel Torres, Ryan Garcia
 theme: sunny
 seconds: 20
 rounds: 5
