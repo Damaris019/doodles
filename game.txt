@@ -10,8 +10,8 @@
   Lines inside these comment marks are notes. The game never reads them.
 -->
 
-title: Doodle Guesser
-by: CS 1101
-theme: paper
+title: Birthday Party Doodles
+by: Miguel Manfre, Damaris, Miguel Torres
+theme: sunny
 seconds: 20
-rounds: 6
+rounds: 5
